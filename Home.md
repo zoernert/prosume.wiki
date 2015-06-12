@@ -1,8 +1,8 @@
-# Prosume # 
+# Prosume 
 
 Prosume ist ein Verfahren zur Integration von so genannten Prosumern in die moderne Stromversorgung. Mit Prosume wird der Stromverbraucher und Stromerzeuger zum smarten Stromkunde.
 
-# Kontakt #
+# Kontakt
 Institut Acror Pilum
 Vertretung Berlin
 Scanbox #01526
